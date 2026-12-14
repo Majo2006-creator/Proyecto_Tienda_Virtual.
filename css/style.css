@@ -1,0 +1,157 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f5f7fa;
+    color: #333;
+}
+
+.navbar {
+    background: #14213d;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #fca311;
+}
+
+.menu {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    color: #fca311;
+}
+
+.inicio {
+    min-height: 430px;
+    background: linear-gradient(135deg, #14213d, #315b8a);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 50px 8%;
+}
+
+.contenido h1 {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.contenido h2 {
+    font-size: 21px;
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+.contenido h3 {
+    color: #fca311;
+    margin-bottom: 30px;
+}
+
+.boton {
+    background: #fca311;
+    color: #14213d;
+    padding: 13px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.nosotros, .productos, .contacto {
+    padding: 55px 8%;
+    text-align: center;
+}
+
+.nosotros h2, .productos h2, .contacto h2 {
+    color: #14213d;
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+.nosotros p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+.contenedor-productos {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.producto {
+    background: white;
+    padding: 25px;
+    width: 250px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.10);
+}
+
+.imagen-producto {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.producto h3 {
+    color: #315b8a;
+    margin-bottom: 10px;
+}
+
+.producto p {
+    line-height: 1.6;
+}
+
+.contacto {
+    background: #e9eef5;
+    line-height: 2;
+}
+
+footer {
+    background: #14213d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 650px) {
+    .navbar {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .contenido h1 {
+        font-size: 28px;
+    }
+}
